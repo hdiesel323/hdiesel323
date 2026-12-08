@@ -4,7 +4,7 @@
 
 ### Hi, I'm HD. I build agent infrastructure you can see.
 
-I run [**futr.work**](https://futr.work): modular AI pods that take real work off an operator's plate, from voice reception and CRM to content and revenue security. I came to engineering from performance marketing, so I build for measurable outcomes, not demos.
+Check out [**futr.work**](https://futr.work). Modular AI pods for operators. Shipping Worldview, see your whole dev stack and AI agent fleet in 3D. Performance Marketer | Builder.
 
 **Building now**
 
