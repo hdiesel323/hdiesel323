@@ -12,7 +12,8 @@ Check out [**futr.work**](https://futr.work). Modular AI pods for operators. Shi
 |---|---|
 | [**Worldview**](https://github.com/futr-work/worldview) | A read-only 3D and 2D atlas of your whole dev stack: repos, daemons, servers, and AI agent runs. Zero Python dependencies. Your coding agent maps your setup for you. |
 | [**Factory Pods**](https://github.com/futr-work/factory-pods) | Open-source Cloudflare Worker / MCP pods for SEO, measurement, accounts, and model governance. |
-| [**the-foundation**](https://github.com/hdiesel323/the-foundation) | Multi-agent orchestration with approval gates. |
+| [**The Foundation**](https://github.com/hdiesel323/the-foundation) | Multi-agent orchestration with approval gates. |
+| [**Rivet**](https://github.com/hdiesel323/rivet) | One OpenAI-shaped API for the model providers you already pay for, with a per-call ledger and no markup. |
 
 **Find me**
 
