@@ -2,18 +2,34 @@
   <img src="header.png" alt="futr.work: modular AI pods for the future of work" width="100%">
 </p>
 
-### Hi, I'm HD. I build agent infrastructure you can see.
+## Hi, I'm HD. I build infrastructure for AI agents.
 
-Check out [**futr.work**](https://futr.work). Modular AI pods for operators. Shipping Worldview, see your whole dev stack and AI agent fleet in 3D. Performance Marketer | Builder.
+I'm a performance marketer and the builder behind [**futr.work**](https://futr.work). I want to open one screen and see what my agents did, what it cost, and whether it worked.
 
-**Building now**
+At futr.work, we call an autonomous system with a specific job a **Ship**. You choose the models, decide what the crew can do, and keep a Logbook of the work.
+
+### Build, charter, and run a Ship
+
+| Project | What you can do |
+|---|---|
+| [**Shipyard**](https://github.com/futr-work/shipyard) | Build Ships with the open-source `sy` CLI. Run work in isolation, verify changes with a different model family, and keep a receipt for each run. |
+| [**Shipbroker**](https://github.com/futr-work/shipbroker) | Package a Ship, test it offline, and list it for sale or charter. [Browse the directory](https://ships.futr.work/). |
+| [**Managed&nbsp;Harbor**](https://app.futr.work/) | Commission Ships, connect your models, and inspect runs and results across your fleet. |
+
+### What I'm building now
+
+My **SEO/AGO flagship** tracks how sites perform in search. I'm building out a crew to improve visibility in search engines and AI-generated answers, then measure which changes bring in qualified leads.
+
+Each [**Shipmate**](https://github.com/futr-work/shipbroker/blob/main/docs/SHIPMATES.md) owns a specific part of the job. For example, the Navigator spots a page that gets impressions but few clicks. The Editor drafts a change, the Inspector checks it, and the Purser measures what happened after publication.
+
+### More open-source projects
 
 | Project | What it does |
 |---|---|
-| [**Worldview**](https://github.com/futr-work/worldview) | A read-only 3D and 2D atlas of your whole dev stack: repos, daemons, servers, and AI agent runs. Zero Python dependencies. Your coding agent maps your setup for you. |
-| [**Factory&nbsp;Pods**](https://github.com/futr-work/factory-pods) | Open-source Cloudflare Worker / MCP pods for SEO, measurement, accounts, and model governance. |
+| [**Worldview**](https://github.com/futr-work/worldview) | A read-only 2D and 3D map of your repos, services, servers, and agent runs. |
+| [**Factory&nbsp;Pods**](https://github.com/futr-work/factory-pods) | Cloudflare Workers with MCP tools for SEO, measurement, accounts, and model governance. |
 | [**The&nbsp;Foundation**](https://github.com/hdiesel323/the-foundation) | Multi-agent orchestration with approval gates. |
-| [**Rivet**](https://github.com/hdiesel323/rivet) | One OpenAI-shaped API for the model providers you already pay for, with a per-call ledger and no markup. |
+| [**Rivet**](https://github.com/hdiesel323/rivet) | One OpenAI-compatible API for the model providers you already pay for, with a per-call ledger and no markup. |
 
 **Find me**
 
