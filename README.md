@@ -22,6 +22,18 @@ My **SEO/AGO flagship** tracks how sites perform in search. I'm building out a c
 
 Each [**Shipmate**](https://github.com/futr-work/shipbroker/blob/main/docs/SHIPMATES.md) owns a specific part of the job. For example, the Navigator spots a page that gets impressions but few clicks. The Editor drafts a change, the Inspector checks it, and the Purser measures what happened after publication.
 
+### Five projects you can try offline
+
+Each case study includes a short Python demo with synthetic data. No API keys or package installs needed.
+
+| Project | Try it |
+|---|---|
+| [**Counterfield**](https://github.com/hdiesel323/counterfield-showcase) | Decide whether four deliveries justify a 48-hour shipping promise. |
+| [**Orrery**](https://github.com/hdiesel323/orrery-showcase) | Find the bike shop page that gained impressions and lost clicks. |
+| [**Sounding**](https://github.com/hdiesel323/sounding-showcase) | Compare brands named in AI answers with the sources those answers cite. |
+| [**Pi Durable Checkpoint**](https://github.com/hdiesel323/agent-recovery-lab) | Interrupt a process after step three and verify that recovery skips completed work. |
+| [**Workspace Scout**](https://github.com/hdiesel323/workspace-scout-showcase) | Compare two Git snapshots and suppress repeat alerts. |
+
 ### More open-source projects
 
 | Project | What it does |
